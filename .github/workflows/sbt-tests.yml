@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - name: Get submodules
@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -51,7 +51,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -62,7 +62,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -73,7 +73,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -84,7 +84,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -95,7 +95,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -106,7 +106,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     env:
       VM_DEFAULT_RULES: "0"  # Disable precompiled header files
     steps:
@@ -119,7 +119,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -130,7 +130,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -141,7 +141,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     env:
       VM_DEFAULT_RULES: "0"  # Disable precompiled header files
     steps:
@@ -154,7 +154,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
@@ -165,7 +165,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     container:
-      image: ghcr.io/spinalhdl/docker:${{ inputs.docker_image_version }}
+      image: ghcr.io/readon/spinalhdl-docker:${{ inputs.docker_image_version }}
     steps:
     - uses: actions/checkout@v3
     - uses: ./.github/actions/get-compiled
