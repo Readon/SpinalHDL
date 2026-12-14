@@ -1,0 +1,178 @@
+From cb5a63fe2f0bba164f114b66be4caefd94ce6721 Mon Sep 17 00:00:00 2001
+From: Readon <3614708+Readon@users.noreply.github.com>
+Date: Mon, 14 Dec 2026 04:01:12 +0000
+Subject: [PATCH] Test with SpinalHDL Docker image v1.4.0
+
+Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>
+---
+ .github/workflows/mill-tests.yml           | 26 +++++++++++-----------
+ .github/workflows/run-tests-2_13.yml       |  2 +-
+ .github/workflows/run-tests-verilator5.yml |  2 +-
+ .github/workflows/run-tests.yml            |  4 ++--
+ 4 files changed, 17 insertions(+), 17 deletions(-)
+
+diff --git a/.github/workflows/mill-tests.yml b/.github/workflows/mill-tests.yml
+index 58b8005be..844730bc1 100644
+--- a/.github/workflows/mill-tests.yml
++++ b/.github/workflows/mill-tests.yml
+@@ -17,7 +17,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - name: Get submodules
+@@ -35,7 +35,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -46,7 +46,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -57,7 +57,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -69,7 +69,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -80,7 +80,7 @@ jobs:
+           runs-on: ubuntu-latest
+           timeout-minutes: 90
+           container:
+-            image: ghcr.io/spinalhdl/docker:latest
++            image: ghcr.io/spinalhdl/docker:v1.4.0
+           steps:
+           - uses: actions/checkout@v3
+           - uses: ./.github/actions/get-compiled
+@@ -91,7 +91,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -102,7 +102,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -113,7 +113,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -124,7 +124,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -135,7 +135,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 120
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -147,7 +147,7 @@ jobs:
+         runs-on: ubuntu-latest
+         timeout-minutes: 90
+         container:
+-          image: ghcr.io/spinalhdl/docker:latest
++          image: ghcr.io/spinalhdl/docker:v1.4.0
+         steps:
+         - uses: actions/checkout@v3
+         - uses: ./.github/actions/get-compiled
+@@ -159,7 +159,7 @@ jobs:
+           runs-on: ubuntu-latest
+           timeout-minutes: 90
+           container:
+-            image: ghcr.io/spinalhdl/docker:latest
++            image: ghcr.io/spinalhdl/docker:v1.4.0
+           steps:
+           - uses: actions/checkout@v3
+           - uses: ./.github/actions/get-compiled
+diff --git a/.github/workflows/run-tests-2_13.yml b/.github/workflows/run-tests-2_13.yml
+index 62edb76f1..a1da2b246 100644
+--- a/.github/workflows/run-tests-2_13.yml
++++ b/.github/workflows/run-tests-2_13.yml
+@@ -21,4 +21,4 @@ jobs:
+       scala_version: '2.13.12'
+       runner_os: 'Linux'
+       github_sha: ${{ github.sha }}
+-      docker_image_version: 'v1.2.0'
++      docker_image_version: 'v1.4.0'
+diff --git a/.github/workflows/run-tests-verilator5.yml b/.github/workflows/run-tests-verilator5.yml
+index 70dc98148..0c1ff9feb 100644
+--- a/.github/workflows/run-tests-verilator5.yml
++++ b/.github/workflows/run-tests-verilator5.yml
+@@ -21,4 +21,4 @@ jobs:
+       scala_version: '2.12.18'
+       runner_os: 'Linux'
+       github_sha: ${{ github.sha }}
+-      docker_image_version: 'v1.3.0'
++      docker_image_version: 'v1.4.0'
+diff --git a/.github/workflows/run-tests.yml b/.github/workflows/run-tests.yml
+index ab8b9a318..c9116b6e4 100644
+--- a/.github/workflows/run-tests.yml
++++ b/.github/workflows/run-tests.yml
+@@ -21,14 +21,14 @@ jobs:
+       scala_version: '2.12.18'
+       runner_os: 'Linux'
+       github_sha: ${{ github.sha }}
+-      docker_image_version: 'v1.2.0'
++      docker_image_version: 'v1.4.0'
+ 
+   scaladoc:
+     needs: run-test
+     runs-on: ubuntu-latest
+     timeout-minutes: 30
+     container:
+-      image: ghcr.io/spinalhdl/docker:latest
++      image: ghcr.io/spinalhdl/docker:v1.4.0
+     steps:
+     - uses: actions/checkout@v3
+     - uses: ./.github/actions/get-compiled
+-- 
+2.56.1
+
